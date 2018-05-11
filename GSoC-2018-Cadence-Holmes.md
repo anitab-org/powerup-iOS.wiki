@@ -28,7 +28,7 @@ As a researcher, I tend towards user experience and interaction design, especial
 #### What have you accomplished (list specific items accomplished)?
 
 - I've met and chatted with several people!
-- I've taken this time to also become more familiar with the PowerUp iOS codebase and database.
+- I've taken this time to become more familiar with the PowerUp iOS codebase and database.
 - In order to move forward with my proposal, it was necessary to map out the current Q&A database. It turned out to be a bit of a pain to do manually, so I created a web app that automatically parses the tables and lays out the records in a connected tree. It's been a huge help to me in planning my time tables, but I think it's also going to be a big help as we try to clean up and improve on the current scenario writing. https://github.com/justKD/Sqlite-GoJS-DB-Map
 
 #### What issues or roadblocks have you encountered this week?
