@@ -42,7 +42,7 @@ As a researcher, I tend towards user experience and interaction design, especial
 #### What do you plan to accomplish next week?
 
 - I'm mulling over how to best help with the scenario writing. It's a little overwhelming for a number of reasons, but I started another web app that might be able to help with designing scenarios more efficiently.
-- I'm also finalizing my design plans for the classes I need to implement. I want to ensure the new functionality I implement leaves a minimal footprint on existing code. 
+- I'm also finalizing my design plans for the classes I need to implement. I want to ensure the new functionality leaves a minimal footprint on existing code. 
 
 #### How does your progress compare to your project schedule?
 
