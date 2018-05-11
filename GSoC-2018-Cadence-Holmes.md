@@ -7,7 +7,7 @@
 ***
 
 ## Links
-[My Techical and Artistic Portfolio](https://cady.notnatural.co/) | [GitHub](https://github.com/justKD)
+[My Portfolio](https://cady.notnatural.co/) | [GitHub](https://github.com/justKD)
 
 ## Bio
 I'm a music major. Well, I'm a PhD candidate in Experimental Music and Digital Media, but my degree will technically come from the School of Music. I've never taken a formal comp sci or coding class. I got into programming when learning Csound to compose electronic music. It's been a ride since then, mostly through circumstance. Now I primarily do web and mobile development, most often for art and/or social justice/awareness/growth, and I'm always looking for new opportunities to learn and grow.
