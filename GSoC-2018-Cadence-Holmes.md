@@ -56,6 +56,7 @@ As a researcher, I tend towards user experience and interaction design, especial
 
 - I shared a different take on the mapper tool. The Sqlite mapper is still useful for checking the current state of the database, but I also have been working on a tool to help create and edit scenarios. I shared it with the PowerUp team at our weekly meeting. It's already been useful to me in creating dummy data for testing, but I think it can be used as a general tool for building and maintaining branching scenarios. Detailed description in the readme.
 https://github.com/justKD/powerup-scenario-builder
+![](https://media.giphy.com/media/TG90eEIlirnCAykzhl/giphy.gif)
 
 - I started writing classes to handle the out-of-context events I've proposed. I've finished a working initial version of the popup controller. Right now the scenario view controller is checking for and presenting the popups, but they could also be added to mini-games.
 
