@@ -47,3 +47,71 @@ As a researcher, I tend towards user experience and interaction design, especial
 #### How does your progress compare to your project schedule?
 
 - I think things are on track. Coding officially starts Monday!
+
+***
+
+### Week 1 - 5/14 - 5/18
+
+#### What have you accomplished (list specific items accomplished)?
+
+- I shared a different take on the mapper tool. The Sqlite mapper is still useful for checking the current state of the database, but I also have been working on a tool to help create and edit scenarios. I shared it with the PowerUp team at our weekly meeting. It's already been useful to me in creating dummy data for testing, but I think it can be used as a general tool for building and maintaining branching scenarios.
+https://github.com/justKD/powerup-scenario-builder
+
+- I started writing classes to handle the out-of-context events I've proposed. I've finished a working initial version of the popup controller. Right now the scenario view controller is checking for and presenting the popups, but they could also be added to mini-games.
+
+- ![PopupEventController Example](https://media.giphy.com/media/fdYh6FRMYeyAoDjO4D/giphy.gif)
+
+I'm trying to build the class to be as easy-to-use as possible, and especially trying to leave the smallest footprint on existing code as I can. Here's an example of launching a popup:
+```
+guard let model : PopupEvent = popupEvents[popupID] else {return}
+let event : PopupEventPlayer? = PopupEventPlayer(delegate: self, model: model)
+guard let popup = event else {return}
+self.view.addSubview(popup)
+
+/* Line by line, this code:
+- retrieves/initializes a model
+- initializes a local instance of the PopupEventPlayerClass, assigning the presenting controller as the delegate
+- checks to ensure a everything's worked so far
+- adds the view to the controller - the class handles it's own geometry, animations, sound, and interactions
+- (the model provides strings, badge image name, and checks for sound)
+*/
+```
+- You can check out the entire class here:
+[PopupEventPlayer.swift on GitHub](https://github.com/justKD/powerup-iOS/blob/develop/Powerup/OOC-Event-Classes/PopupEventPlayer.swift)
+
+- I added a new field to the Answer table for popupID, and have a model file to hold a list of the popup models. Something like this:
+```
+let popupEvents = [
+    1: PopupEvent(mainText: "test model 1",
+                  subText: "has sound",
+                  image: "minesweeper_abstinence_heart",
+                  useSound: true),
+    2: etc.
+```
+- The only changes to existing code were to update the answer retrieval to account for the new field without crashing, and to call the new function when an answer is selected.
+    - Change the answer model to include the popupID field
+    - Change the database accessor to include a constant for the new field and return it in the answer model
+    - Call the function to present the popup when an answer is selected
+
+- After finishing this class, I created test data and have been trying to put the class through the paces. It *should* always gracefully exit any functions (or just ignore a field) if anything is wonky, but never cause a fatal error.
+
+- I also updated existing unit tests to ensure they still pass.
+
+#### What issues or roadblocks have you encountered this week?
+
+- Nothing serious. It's kind of a pain switching back and forth between javascript and swift. They are similar enough in syntax to cause muscle memory headaches.
+- I was looking into creating UI tests for the class. Setting them up is a little different from unit test cases, so it wasn't as easy as just adding a test class to the existing test target.
+
+#### Have they been resolved, and if so, how?
+
+- I'm getting there. I just need some more time getting back into the Swift groove.
+- I'm going to try and get the target for UI tests set up this week.
+
+#### What do you plan to accomplish next week?
+
+- I'm going to work on getting the UI test environment ready and design tests for the PopupEventController class.
+- And I'm going to start work on the intro and outro story sequence classes.
+
+#### How does your progress compare to your project schedule?
+
+- My original plan is having to change a bit since the current scenario content is evolving. I'm on track to finish the code infrastructure by the end of the first coding period.
