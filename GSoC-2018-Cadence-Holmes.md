@@ -62,7 +62,7 @@ https://github.com/justKD/powerup-scenario-builder
 
 - ![PopupEventController Example](https://media.giphy.com/media/fdYh6FRMYeyAoDjO4D/giphy.gif)
 
-I'm trying to build the class to be as easy-to-use as possible, and especially trying to leave the smallest footprint on existing code as I can. It's also designed to take advantage of iOS ARC. By subclassing UIView and using a delegate method, the view can be added and released all from an instanced variable rather than creating a strong reference to a persistent view. Here's an example of launching a popup:
+I'm trying to build the class to be as easy-to-use as possible, and especially trying to leave the smallest footprint on existing code as I can. By subclassing UIView and using a delegate method, the view can be added and released all from an instanced variable rather than creating a strong reference to a persistent view. Here's an example of launching a popup:
 ```
 guard let model : PopupEvent = popupEvents[popupID] else {return}
 let event : PopupEventPlayer? = PopupEventPlayer(delegate: self, model: model)
