@@ -54,14 +54,14 @@ As a researcher, I tend towards user experience and interaction design, especial
 
 #### What have you accomplished (list specific items accomplished)?
 
-- I shared a different take on the mapper tool. The Sqlite mapper is still useful for checking the current state of the database, but I also have been working on a tool to help create and edit scenarios. I shared it with the PowerUp team at our weekly meeting. It's already been useful to me in creating dummy data for testing, but I think it can be used as a general tool for building and maintaining branching scenarios.
+- I shared a different take on the mapper tool. The Sqlite mapper is still useful for checking the current state of the database, but I also have been working on a tool to help create and edit scenarios. I shared it with the PowerUp team at our weekly meeting. It's already been useful to me in creating dummy data for testing, but I think it can be used as a general tool for building and maintaining branching scenarios. Detailed description in the readme.
 https://github.com/justKD/powerup-scenario-builder
 
 - I started writing classes to handle the out-of-context events I've proposed. I've finished a working initial version of the popup controller. Right now the scenario view controller is checking for and presenting the popups, but they could also be added to mini-games.
 
 - ![PopupEventController Example](https://media.giphy.com/media/fdYh6FRMYeyAoDjO4D/giphy.gif)
 
-I'm trying to build the class to be as easy-to-use as possible, and especially trying to leave the smallest footprint on existing code as I can. Here's an example of launching a popup:
+I'm trying to build the class to be as easy-to-use as possible, and especially trying to leave the smallest footprint on existing code as I can. It's also designed to take advantage of iOS ARC. By subclassing UIView and using a delegate method, the view can be added and released all from an instanced variable rather than creating a strong reference to a persistent view. Here's an example of launching a popup:
 ```
 guard let model : PopupEvent = popupEvents[popupID] else {return}
 let event : PopupEventPlayer? = PopupEventPlayer(delegate: self, model: model)
@@ -76,6 +76,12 @@ self.view.addSubview(popup)
 - (the model provides strings, badge image name, and checks for sound)
 */
 ```
+- It times itself for automatic dismissal, or can be tapped to manually dismiss it. Then it calls the delegate method where it can be removed from the main view, and ARC handles the rest.
+```
+func popupDidFinish(sender: PopupEventPlayer) {
+    sender.removeFromSuperview()
+}
+```
 - You can check out the entire class here:
 [PopupEventPlayer.swift on GitHub](https://github.com/justKD/powerup-iOS/blob/develop/Powerup/OOC-Event-Classes/PopupEventPlayer.swift)
 
@@ -88,10 +94,11 @@ let popupEvents = [
                   useSound: true),
     2: etc.
 ```
-- The only changes to existing code were to update the answer retrieval to account for the new field without crashing, and to call the new function when an answer is selected.
+- The only changes to existing code were:
     - Change the answer model to include the popupID field
     - Change the database accessor to include a constant for the new field and return it in the answer model
     - Call the function to present the popup when an answer is selected
+    - Declare the view controller as the delegate and add the delegate method
 
 - After finishing this class, I created test data and have been trying to put the class through the paces. It *should* always gracefully exit any functions (or just ignore a field) if anything is wonky, but never cause a fatal error.
 
