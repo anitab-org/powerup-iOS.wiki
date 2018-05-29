@@ -50,7 +50,7 @@ As a researcher, I tend towards user experience and interaction design, especial
 
 ***
 
-### Week 1 - 5/14 - 5/18
+### Week 1 - 5/14
 
 #### What have you accomplished (list specific items accomplished)?
 
@@ -64,12 +64,14 @@ https://github.com/justKD/powerup-scenario-builder
 
 I'm trying to build the class to be as easy-to-use as possible, and especially trying to leave the smallest footprint on existing code as I can. By subclassing UIView and using a delegate method, the view can be added and released all from an instanced variable rather than creating a strong reference to a persistent view. Here's an example of launching a popup:
 ```
-guard let model : PopupEvent = popupEvents[popupID] else {return}
-let event : PopupEventPlayer? = PopupEventPlayer(delegate: self, model: model)
-guard let popup = event else {return}
+guard let popups = PopupEvents().scenarioPopups[scenarioID] else { return }
+guard let model: PopupEvent = popups[popupID] else { return }
+let event: PopupEventPlayer? = PopupEventPlayer(delegate: self, model: model)
+guard let popup = event else { return }
 self.view.addSubview(popup)
 
 /* Line by line, this code:
+- retrieves the collection of popups for the current scenario
 - retrieves/initializes a model
 - initializes a local instance of the PopupEventPlayerClass, assigning the presenting controller as the delegate
 - checks to ensure a everything's worked so far
@@ -123,3 +125,59 @@ let popupEvents = [
 #### How does your progress compare to your project schedule?
 
 - My original plan is having to change a bit since the current scenario content is evolving. I'm on track to finish the code infrastructure by the end of the first coding period.
+
+***
+
+### Week 2 - 5/21
+
+#### What have you accomplished (list specific items accomplished)?
+
+- I finished a first working version of the StorySequencePlayer class. It handles stepping through a collection of events that each describe a scene. Each step contains a left and right component that describes an image, text, and animations.
+Similar to the PopupEventPlayer class, StorySequencePlayer is designed to be as self-contained as possible.
+```
+guard let model = StorySequences().intros[scenarioID] else { return }
+let sequenceView: StorySequencePlayer = StorySequencePlayer(delegate: self, model: model)
+self.view.addSubview(sequenceView)
+
+/*
+- get the collection of scenario intros and retrieve the correct model if it exists
+- create an instanced StorySequencePlayer passing the delegate and model
+- add to top view
+*/
+
+```
+- I also wrote a class to help create animations. It's based off of a concept that I've used in objective-c, but I think swift improves it greatly.
+- I'm using this class to animate events in the story sequences, but it could be used elsewhere in the app
+```
+/*
+- The Animate class attaches to any UIView and lets it be animated using a pseudo-sentence syntax
+- You can chain together events that should happen simultaneously using .function()
+- And you can chain together timed events using the optional callback function then: {}
+- Animate includes functions for basic transforms, as well as some other pre-designed more complex animations
+*/
+
+Animate(view, duration).setOptions(.curveLinear).rotate(to: 90)
+
+let view = Animate(view, duration)
+view.setSpring(damping, velocity).translate(by: [50, 0], then: {
+    view.flip().shake(then: {
+        view.reset()
+    })
+})
+```
+
+#### What issues or roadblocks have you encountered this week?
+
+- I'm not used to actually working with other people in a git project. I'm usually free to be sloppy and make random edits and changes without explanation, and then merging a big chunk of well-worked code.
+
+#### Have they been resolved, and if so, how?
+
+- I think so. I just have to be careful and actually think about how I'm structuring changes in branches and commits.
+
+#### What do you plan to accomplish next week?
+
+- Tests for the new OOC classes.
+
+#### How does your progress compare to your project schedule?
+
+- Still on track to finish coding the main infrastructure to handle OOC events by the end of the first coding period.
