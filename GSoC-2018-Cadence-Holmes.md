@@ -181,3 +181,34 @@ view.setSpring(damping, velocity).translate(by: [50, 0], then: {
 #### How does your progress compare to your project schedule?
 
 - Still on track to finish coding the main infrastructure to handle OOC events by the end of the first coding period.
+
+***
+
+### Week 3 - 6/1
+
+#### What have you accomplished (list specific items accomplished)?
+
+- I finished automated UI tests for StorySequencePlayer and PopupEventPlayer. They test expectations for user interaction.
+- I've also finished unit tests for both classes. Since their general functionality is being tested in the UI tests, my unit tests focus on being thorough and asserting that the datasets are complete. I've set them up with the expectation that the datasets will be a part of the platform agnostic databases rather than hard coded in swift.
+- The StorySequencePlayer test asserts that all strings from the database match existing options. It tests for media files (sound and images) as well as testing that the position and animation enums are matched.
+- The PopupEventPlayer unit tests check each stored model by creating an instance of PopupEventPlayer and asserting that the correct elements exist and match the data we expect.
+
+#### What issues or roadblocks have you encountered this week?
+
+- I haven't submitted the PR for the unit tests yet because one of the UI test PRs is causing an issue. Even though the StorySequencePlayer test passes in Xcode, the Travis-CI check is failing. At first, it was because I didn't account for an actual new game not showing as many screens as starting a new game and overwriting old data, but now it's not entirely clear what the issue is. Travis fails when it tries to find a button to tap, but it can log the buttons data at that time, and running the actual test in Xcode doesn't have the same issue.
+
+#### Have they been resolved, and if so, how?
+
+- The Travis check hasn't been resolved yet. It's just not entirely clear to me what is different between running the test in Xcode and what Travis-CI tries to do.
+
+#### What do you plan to accomplish next week?
+
+- I want to get this Travis thing resolved for sure, but otherwise I have a couple housekeeping issues to deal with in the new classes:
+- There's a bug in the story player text: when new text is generated, all text slides up and old text fades some. The issue is when the left and right events both have text. The left side is added first, and, even though it is new text, it fades right away. I've got a fix in mind and will implement it soon. 
+- Then, I need to add in an example outro sequence. That shouldn't be a big deal since the event is the same as an intro, but the way it is launched is different and needs to be tested.
+- Finally, I want to move the datasets to an external file that could be used cross-platform. Right now they are just hard coded in the app. I need to move the data and create the functionality to parse them.
+- (I also want to create examples of how I envision these story sequences could be used. I think there's opportunity to use them in different ways.)
+
+#### How does your progress compare to your project schedule?
+
+- Still on track to finish coding the main infrastructure to handle OOC events by the end of the first coding period. I should then be able to start documentation beyond the in-line comments and markdown, and to prepare issues to help port the classes to Android.
