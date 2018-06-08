@@ -212,3 +212,33 @@ view.setSpring(damping, velocity).translate(by: [50, 0], then: {
 #### How does your progress compare to your project schedule?
 
 - Still on track to finish coding the main infrastructure to handle OOC events by the end of the first coding period. I should then be able to start documentation beyond the in-line comments and markdown, and to prepare issues to help port the classes to Android.
+
+***
+
+### Week 4 - 6/8
+
+#### What have you accomplished (list specific items accomplished)?
+
+- @sunjunkie discovered the issue with the UI tests was due to differences in OS versions. It took some time to hunt down, but the fix ended up being pretty simply. You can find the details in [PR #284](https://github.com/systers/powerup-iOS/pull/283).
+- I've worked on some issues with the unit tests, and submitted the PRs.
+- I created an example outro sequence, and updated the scenario view controller to handle outro sequences. Unlike the intro sequences, they change the life cycle of the view controller which required some rethinking in how it would handle that.
+- I fixed text fading too soon in StorySequencePlayer. I described the issue in last weeks wiki update.
+
+#### What issues or roadblocks have you encountered this week?
+
+- I'm having another issue with Travis-CI, this time with the Popup unit test. I'm testing the popup dataset by creating every popup and testing that they have things where they should be and are playing sound if they should. It's passing locally in Xcode, but Travis fails because it doesn't have audio routing and can't create the audio player. I'm looking into options, but this test may not be that beneficial anyways. Testing individual components of the class may be enough instead.
+
+#### Have they been resolved, and if so, how?
+
+- The Travis check hasn't been resolved yet.
+
+#### What do you plan to accomplish next week?
+
+- Resolve the new issue with Travis tests
+- StorySequencePlayer needs an update due to an oversight. It doesn't handle swapping character images between steps well. Right now, the best way is to hide an image, change it, and display the view again. I'd like to have a way to script an instant change and appropriate animation in the model.
+- I haven't gotten to moving the datasets to an external file yet. Now I'll wait to update the StorySequencePlayer model, but this is still something I want to start working on this week.
+- (I also want to create examples of how I envision these story sequences could be used. I think there's opportunity to use them in different ways.)
+
+#### How does your progress compare to your project schedule?
+
+- The main infrastructure for handling the events is essentially done. Intro sequences work, outro sequences work, and popups work. The issues with Travis have set me back a bit, but not much. I do want to do this small redesign on StorySequencePlayer, and I still need to add the functionality that will support cross-platform models. In the next phase, I want to get solid documentation for scripting these events and how to implement them. Originally, I had wanted to help add content to the scenarios using these classes, but since the scenarios are changing fast, and new ones are being added, I think it might be more beneficial to work on the scenario design lifecycle. The tool I created to map and export scenario dialogue is already a start for that, but I'm thinking it might be useful to have another tool to better design and create popups and story sequences. Right now you would still have to script both in the format of the model.
