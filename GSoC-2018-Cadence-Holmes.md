@@ -242,3 +242,37 @@ view.setSpring(damping, velocity).translate(by: [50, 0], then: {
 #### How does your progress compare to your project schedule?
 
 - The main infrastructure for handling the events is essentially done. Intro sequences work, outro sequences work, and popups work. The issues with Travis have set me back a bit, but not much. I do want to do this small redesign on StorySequencePlayer, and I still need to add the functionality that will support cross-platform models. In the next phase, I want to get solid documentation for scripting these events and how to implement them. Originally, I had wanted to help add content to the scenarios using these classes, but since the scenarios are changing fast, and new ones are being added, I think it might be more beneficial to work on the scenario design lifecycle. The tool I created to map and export scenario dialogue is already a start for that, but I'm thinking it might be useful to have another tool to better design and create popups and story sequences. Right now you would still have to script both in the format of the model.
+
+***
+
+### Week 5 - 6/15
+
+#### What have you accomplished (list specific items accomplished)?
+
+- The issue with Travis is resolved, but I had to change the unit tests to not invoke the sound api. I think it makes the test less useful, but the classes are changing a little, so I need to re-evaluate the tests in any case.
+- I've updated the classes to parse json into the swift models, so the popup and sequence scripts can be cross-platform.
+- I've worked on small fixes and code clean up in the new classes.
+- While working on those things, I realized creating story scripts would always be slightly inaccessible as long as the data had to be coded in text, so I proposed a new tool to visually design story sequences, and export it in the correct json format. There's a good bit of work to do to make the whole process intuitive, but I think this and the scenario builder could make the process way more accessible to everyone, coder or otherwise. Everyone seemed responsive to the idea, so I'm going to move forward with working on it as an amendment to my GSoC work. Originally, I had planned to work on scripting and sourcing content for the scenarios, but they are evolving too fast to really do anything meaningful in that regards. I feel good about working on this design tool though, because it serves a related purpose and could have a larger impact on the project.
+
+Over the past couple days, I've started working on an interactive mock. The general concept behind the interface for creating a single story sequence is pretty straight forward, but I'm concerned with how to handle organizing and combining them all into a single JSON that can just be dropped into the project. One of the biggest problems is properly identifying and connecting any outro sequences with the answer that will trigger them. The easy solution would be to just require the user to know and input that manually when creating the sequence, but I'd like to try and connect the scenario builder somehow. I'm thinking this could be a more connected environment rather than individual tools, but I'll start with just getting the designer to export a single script at a time. 😸
+
+[![need_for_powerup_database_tools_sequence_builder.png](https://s22.postimg.cc/6scu0cdld/need_for_powerup_database_tools_sequence_builder.png)](https://postimg.cc/image/kyskvkogd/)
+
+#### What issues or roadblocks have you encountered this week?
+
+- I haven't finished working on the issue with the "swapping images instantly" problem. It was a combination of getting side tracked with proposing this new design tool and wanting to get outstanding PRs checked in before moving forward.
+
+- I was planning on moving forward with public documentation on how to script for and use the new classes, but I think that should wait now. This sequence design tool will affect this process a good bit.
+
+#### Have they been resolved, and if so, how?
+
+- Not yet. I want to think some more on the sequence designer and get some feedback on the interactive mock, so I'll tackle this soon.
+
+#### What do you plan to accomplish next week?
+
+- Tackle the issue with StorySequencePlayer image swapping.
+- Finish initial designs on the sequence builder app and start working on that.
+
+#### How does your progress compare to your project schedule?
+
+- I need to update my timeline since my proposed project is changing a bit. I think I can finish a stable working version of this sequence builder by the end of this coding phase, and then I'd like to tie it all together (the classes, the scenario builder, and the sequence builder) and create public documentation during the last phase.
