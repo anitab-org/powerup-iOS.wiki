@@ -276,3 +276,39 @@ Over the past couple days, I've started working on an interactive mock. The gene
 #### How does your progress compare to your project schedule?
 
 - I need to update my timeline since my proposed project is changing a bit. I think I can finish a stable working version of this sequence builder by the end of this coding phase, and then I'd like to tie it all together (the classes, the scenario builder, and the sequence builder) and create public documentation during the last phase.
+
+***
+
+### Week 6 - 6/22
+
+#### What have you accomplished (list specific items accomplished)?
+
+- I finished solving the issue with swapping images in the StorySequencePlayer class. I had thought it would be easiest to just add an animation or position option to let the class know when to handle the swap, but I was never really happy with that since it would make it impossible to include a new position or animation at the same time. 
+
+The big problem was how to handle different versions of the same character if I were to automate the process. For example, you could have an image that was "character-happy" and "character-sad" as well as "character-2-happy" and "character-2-sad". I didn't want the hide/show to automatically happen every time a new image was used because of this.
+
+Ultimately, I resolved the issue by requiring that character images for these sequences be named using the specific format "character-name^version". I think the carat is unique enough to ensure it doesn't get in the way to naming the file, but it allows me to separate the string components and compare when a character is different, not just the image. Then I added the logic to be able to automatically test for this, and if the character changes it hides the image, changes it, and shows it again accounting for any newly assigned position or animation.
+
+- I've started working on the new sequence builder tool. I finished an interactive mock to present to the team for feedback. Now I'm working on getting the live project up and running. It wasn't that big of a leap from the mock to going live, but since I used Webflow to create the mock, not all of the CSS translates directly unless I just exported the mock as code. Which would make it much more difficult to change in the future since it relies on a lot of things specific to Webflow.
+
+- After starting, I realized the CSS was getting out hand since so many classes re-used similar things. I backtracked a bit and am now using LESS to help consolidate things and make it more manageable and readable.
+
+- I also realized the back end would be easier to handle if it was built on a state/props library. I'm trying to make sure the CSS is also clear and contained enough to support that.
+
+#### What issues or roadblocks have you encountered this week?
+
+- Aside from backtracking a bit when I started working on the live development project for the new tool, nothing really.
+
+- One of the concerns I brought up during our team meeting was how to integrate this designer with the necessary data for accessing it in the game. Creating and exporting the dataset is one thing, but as the scenarios evolved I was worried that it would become burdensome to maintain entry and exit points and which scene belonged where. The solution suggested in the meeting was to just focus on having one ending scene instead of multiple scenes. I think that's ok, but I'm also still mulling this one over.
+
+#### Have they been resolved, and if so, how?
+
+- Yes. I'm moving forward with a more solid dev environment and nothing is obviously in the way.
+
+#### What do you plan to accomplish next week?
+
+- Get the CSS finished for the designer and get basic UI functionality added in.
+
+#### How does your progress compare to your project schedule?
+
+- I still need to finish updating my timeline. I started working on that this past week, but I realized I was already making changes that would change anything I put down. I can better evaluate the timeline now though, so I just need to finish it.
