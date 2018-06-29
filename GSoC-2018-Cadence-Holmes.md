@@ -312,3 +312,29 @@ Ultimately, I resolved the issue by requiring that character images for these se
 #### How does your progress compare to your project schedule?
 
 - I still need to finish updating my timeline. I started working on that this past week, but I realized I was already making changes that would change anything I put down. I can better evaluate the timeline now though, so I just need to finish it.
+
+***
+
+### Week 6 - 6/29
+
+#### What have you accomplished (list specific items accomplished)?
+
+- I've settled on using VueJS to handle some of the front-end work in the Sequence Designer app. It's robust and easy to include since it only requires a script to be included. I'm not really building it entirely as a Vue app though. Vue is being used in the simplest way to have the DOM watch and update along with datasources. It shouldn't require extensive Vue familiarity to be able to jump in and figure out what's going on. I'm still using jQuery to handle most of the DOM interactions, and organizing the app as a plain javascript project.
+
+Vue is like React or Angular. It's less popular in general, but has been gaining since the release of Vue2 and VueX. Vue is used by the likes of Gitlab, Xiaomi, Alibaba, Grammarly, and Behance. Facebook and Netflix have also used Vue for some of their products. 
+
+- This week I've finished the static basic css classes, and I've started implementing basic functionality. So far, you can add and remove cards from the track, and focusing a card retrieves the data and updates the editing fields.
+
+![](https://media.giphy.com/media/2Wg5YII1DzBpiviIgW/giphy.gif)
+
+#### What issues or roadblocks have you encountered this week?
+
+- I haven't encountered any real issues this week.
+
+#### What do you plan to accomplish next week?
+
+- Finish basic functionality - two-way binding for card editing, thumbnail track, managing multiple sequences, exporting to JSON.
+
+#### How does your progress compare to your project schedule?
+
+- I've updated my timeline doc to show the new plans based on the new products I'm working on. I'm on track with the plan.
