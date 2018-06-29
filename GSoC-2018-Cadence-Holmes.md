@@ -287,7 +287,11 @@ Over the past couple days, I've started working on an interactive mock. The gene
 
 The big problem was how to handle different versions of the same character if I were to automate the process. For example, you could have an image that was "character-happy" and "character-sad" as well as "character-2-happy" and "character-2-sad". I didn't want the hide/show to automatically happen every time a new image was used because of this.
 
+![](https://media.giphy.com/media/1X7wkWVD6DdzsvVDTd/giphy.gif)
+
 Ultimately, I resolved the issue by requiring that character images for these sequences be named using the specific format "character-name^version". I think the carat is unique enough to ensure it doesn't get in the way to naming the file, but it allows me to separate the string components and compare when a character is different, not just the image. Then I added the logic to be able to automatically test for this, and if the character changes it hides the image, changes it, and shows it again accounting for any newly assigned position or animation.
+
+![](https://media.giphy.com/media/9Vb9KzagOnHPw3yLwk/giphy.gif)
 
 - I've started working on the new sequence builder tool. I finished an interactive mock to present to the team for feedback. Now I'm working on getting the live project up and running. It wasn't that big of a leap from the mock to going live, but since I used Webflow to create the mock, not all of the CSS translates directly unless I just exported the mock as code. Which would make it much more difficult to change in the future since it relies on a lot of things specific to Webflow.
 
