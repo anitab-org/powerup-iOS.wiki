@@ -342,3 +342,28 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 #### How does your progress compare to your project schedule?
 
 - I've updated my timeline doc to show the new plans based on the new products I'm working on. I'm on track with the plan.
+
+***
+
+### Week 7 - 7-6
+
+#### What have you accomplished (list specific items accomplished)?
+
+- The basic functionality for the sequence designer is finished.
+    - manage cards
+    - history/timetravel
+    - save/load state
+    - import/export work session
+- I got a jump start on the next phase, which is to adapt the UI and functionality to an online storage solution. I've started building a new UI for handling save/load state.
+
+#### What issues or roadblocks have you encountered this week?
+
+- I haven't encountered any real issues this week.
+
+#### What do you plan to accomplish next week?
+
+- Finish the designer for a beta release for testing and feedback.
+
+#### How does your progress compare to your project schedule?
+
+- Everything is on track.
