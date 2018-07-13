@@ -367,3 +367,26 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 #### How does your progress compare to your project schedule?
 
 - Everything is on track.
+
+***
+
+### Week 8 - 7-13
+
+#### What have you accomplished (list specific items accomplished)?
+
+- Story Sequence Designer app is functionally complete. Exports formatted json for use in PowerUp.
+- All that's left is to add in-app help information. The readme documents known issues and future work.
+
+#### What issues or roadblocks have you encountered this week?
+
+- I haven't encountered any real issues this week.
+
+#### What do you plan to accomplish next week?
+
+- Clean up code and move the external tools to Systers repos.
+- Address outstanding issues in the iOS PowerUp repo.
+- Move to Austin.
+
+#### How does your progress compare to your project schedule?
+
+- Everything is on track. Moving forward, I'll be cleaning up and documenting the work I've done so far, especially with clear examples of how to use the external tools to develop content and use it in PowerUp, and how to use the new classes I've added.
