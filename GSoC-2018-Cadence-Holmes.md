@@ -390,3 +390,37 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 #### How does your progress compare to your project schedule?
 
 - Everything is on track. Moving forward, I'll be cleaning up and documenting the work I've done so far, especially with clear examples of how to use the external tools to develop content and use it in PowerUp, and how to use the new classes I've added.
+
+***
+
+### Week 9 - 7-20
+
+#### What have you accomplished (list specific items accomplished)?
+
+- Added help popup to Story Sequence Designer.
+- Synced media assets and addressed an issue with property names.
+- Story Sequence Designer app is live. Tested creating a scenario, exporting the json, and importing/testing in PowerUp. We still need more thorough testing, but the app is officially a stable beta.
+[Live App](https://rawgit.com/systers/powerup-story-designer/master/index.html)
+
+- The Story Designer and Scenario Builder web apps now have repos on the Systers Open Source Github.
+[https://github.com/systers/powerup-scenario-builder](https://github.com/systers/powerup-scenario-builder)
+[https://github.com/systers/powerup-story-designer](https://github.com/systers/powerup-story-designer)
+
+- Addressed an outstanding issue in the PowerUp iOS repo. Adjusted PopupEventPlayer and dependencies to use sound file names rather than a bool. It requires a little more overhead to use, but now popups are more customizable.
+
+- Prepared slides and demos for Phase I/II demo recording.
+
+
+#### What issues or roadblocks have you encountered this week?
+
+- Moving this week was more problematic than it should have been. But I'm here and getting settled. I was behind at the beginning of the week, but I don't think it will affect my planned timeline.
+
+#### What do you plan to accomplish next week?
+
+- Continue addressing outstanding issues in the iOS PowerUp repo.
+- Thorough testing of all products, start to finish.
+- Update code comments and prepare git issues for known quirks/bugs/enhancements.
+
+#### How does your progress compare to your project schedule?
+
+- I'm on track to finish cleaning up the current live, stable versions of all products this week. This weekend I'm playing catch up on addressing old iOS issues, but I got a jump start on full-feature testing this week, so it should balance out. I expect to be on track to create official documentation in a week as planned.
