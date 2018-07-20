@@ -400,13 +400,11 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 - Added help popup to Story Sequence Designer.
 - Synced media assets and addressed an issue with property names.
 - Story Sequence Designer app is live. Tested creating a scenario, exporting the json, and importing/testing in PowerUp. We still need more thorough testing, but the app is officially a stable beta.
-
-[Live App](https://rawgit.com/systers/powerup-story-designer/master/index.html)
+- [Live App](https://rawgit.com/systers/powerup-story-designer/master/index.html)
 
 - The Story Designer and Scenario Builder web apps now have repos on the Systers Open Source Github.
-
-[https://github.com/systers/powerup-scenario-builder](https://github.com/systers/powerup-scenario-builder)
-[https://github.com/systers/powerup-story-designer](https://github.com/systers/powerup-story-designer)
+- [https://github.com/systers/powerup-scenario-builder](https://github.com/systers/powerup-scenario-builder)
+- [https://github.com/systers/powerup-story-designer](https://github.com/systers/powerup-story-designer)
 
 - Addressed an outstanding issue in the PowerUp iOS repo. Adjusted PopupEventPlayer and dependencies to use sound file names rather than a bool. It requires a little more overhead to use, but now popups are more customizable.
 
