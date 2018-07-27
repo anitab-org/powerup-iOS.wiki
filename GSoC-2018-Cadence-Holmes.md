@@ -415,6 +415,10 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 
 - Moving this week was more problematic than it should have been. But I'm here and getting settled. I was behind at the beginning of the week, but I don't think it will affect my planned timeline.
 
+#### Have they been resolved, and if so, how?
+
+- Yes. I'm close to being caught up again.
+
 #### What do you plan to accomplish next week?
 
 - Continue addressing outstanding issues in the iOS PowerUp repo.
@@ -424,3 +428,39 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 #### How does your progress compare to your project schedule?
 
 - I'm on track to finish cleaning up the current live, stable versions of all products this week. This weekend I'm playing catch up on addressing old iOS issues, but I got a jump start on full-feature testing this week, so it should balance out. I expect to be on track to create official documentation in a week as planned.
+
+***
+
+### Week 10 - 7-27
+
+#### What have you accomplished (list specific items accomplished)?
+
+- Recorded demos for Phase I and II.
+
+- Converted issues for the Story Designer app from the readme into git issues.
+
+- Submitted PRs for outstanding issues concerning StorySequencePlayer and PopupEventPlayer.
+   - This closes all related issues and closes the epic.
+
+- Major code refactor in PowerUp Scenario Builder. Optimizations and readability improvements.
+   - Barring any significant bugs or other issues, these are the final builds for now. Consider this Public Beta 1 for both web apps. 
+
+- Reviewed and made updates to other issues in the iOS repo.
+
+- Checked in on issues in the Android repo for porting features from iOS. There are four epic level issues:
+   - #1167 Port PopupEventPlayer.swift
+   - #1168 Port StorySequencePlayer.swift
+   - #1169 Port dependencies for both    
+   - #1271 Port tests for both
+
+#### What issues or roadblocks have you encountered this week?
+
+No issues this week!
+
+#### What do you plan to accomplish next week?
+
+Begin working on public facing documentation.
+
+#### How does your progress compare to your project schedule?
+
+I'm caught up and ready to create the public facing documentation for all of my deliverables. I've completed my timeline except for this final step.
