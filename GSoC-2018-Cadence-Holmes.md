@@ -319,7 +319,7 @@ Ultimately, I resolved the issue by requiring that character images for these se
 
 ***
 
-### Week 6 - 6/29
+### Week 7 - 6/29
 
 #### What have you accomplished (list specific items accomplished)?
 
@@ -345,7 +345,7 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 
 ***
 
-### Week 7 - 7-6
+### Week 8 - 7-6
 
 #### What have you accomplished (list specific items accomplished)?
 
@@ -370,7 +370,7 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 
 ***
 
-### Week 8 - 7-13
+### Week 9 - 7-13
 
 #### What have you accomplished (list specific items accomplished)?
 
@@ -393,7 +393,7 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 
 ***
 
-### Week 9 - 7-20
+### Week 10 - 7-20
 
 #### What have you accomplished (list specific items accomplished)?
 
@@ -431,7 +431,7 @@ Vue is like React or Angular. It's less popular in general, but has been gaining
 
 ***
 
-### Week 10 - 7-27
+### Week 11 - 7-27
 
 #### What have you accomplished (list specific items accomplished)?
 
@@ -464,3 +464,28 @@ Begin working on public facing documentation.
 #### How does your progress compare to your project schedule?
 
 I'm caught up and ready to create the public facing documentation for all of my deliverables. I've completed my timeline except for this final step.
+
+***
+
+### Week 12 - 8-3
+
+#### What have you accomplished (list specific items accomplished)?
+
+- Created public docs for both web apps.
+
+[systers.io/powerup-scenario-builder/](systers.io/powerup-scenario-builder/)
+[systers.io/powerup-story-designer/](systers.io/powerup-story-designer/)
+
+- Almost done with the public API documentation for the new iOS classes. Just need to move it into the git repo wiki.
+
+#### What issues or roadblocks have you encountered this week?
+
+No issues this week!
+
+#### What do you plan to accomplish next week?
+
+Finish the wiki for the `Animate`, `StorySequencePlayer`, and `PopupEventPlayer` public API docs.
+
+#### How does your progress compare to your project schedule?
+
+Once this last item is checked off, I'll have completed all scheduled tasks!
