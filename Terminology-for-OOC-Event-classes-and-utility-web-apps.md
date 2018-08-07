@@ -1,6 +1,6 @@
 ## PowerUp OOC Terminoloy
 
-This document clarifies the terminology I’m using across the various deliverables I’m working on. Most of the tools reference the same working concepts, but need a clear definition for which is which and what does what.
+This document clarifies the terminology related to the work done during GSoC 2018. Most of the tools reference the same working concepts, but need a clear definition for which is which and what does what.
 
 - ### Popup Event Player
    - This is the class for popup views.
