@@ -1,7 +1,6 @@
 # Welcome to PowerUp iOS Project.
 We welcome anyone to contribute to this Open Source Project.
-* You can subscribe to our [systers-dev](http://systers.org/mailman/listinfo/systers-dev) mailing list and send an introductory email.
-* You can join our [slack channel](http://systers.io/slack-systers-opensource/) and navigate to #powerup channel.
+* You can join our [Zulip](https://anitab-org.zulipchat.com/) and navigate to [#powerup channel](https://anitab-org.zulipchat.com/#narrow/stream/222537-powerup).
 
 ## Contribution Guidelines
 * Pick an open issue from the [issue list](https://github.com/systers/powerup-iOS/issues) and claim it in the comments. After approval fix the issue and send us a pull request (PR).
