@@ -11,9 +11,9 @@
 * [Project Requirements](https://github.com/anitab-org/powerup-iOS#setup-for-developers)
 * [Setup and Install](https://github.com/anitab-org/powerup-iOS/wiki/How-to-Set-Up-PowerUp---iOS)
 * [Coding Standards](https://github.com/raywenderlich/swift-style-guide)
-[Project Documentation](https://github.com/anitab-org/powerup-iOS/wiki/Project-Documentation)
-[Difference Between iOS and Android](https://github.com/anitab-org/powerup-iOS/wiki/Differences-Between-iOS-and-Android)
-[Terminology for OOC event classes and utility web apps](https://github.com/anitab-org/powerup-iOS/wiki/Terminology-for-OOC-event-classes-and-utility-web-apps)
+* [Project Documentation](https://github.com/anitab-org/powerup-iOS/wiki/Project-Documentation)
+* [Difference Between iOS and Android](https://github.com/anitab-org/powerup-iOS/wiki/Differences-Between-iOS-and-Android)
+* [Terminology for OOC event classes and utility web apps](https://github.com/anitab-org/powerup-iOS/wiki/Terminology-for-OOC-event-classes-and-utility-web-apps)
 
 **GSoC Students**
 
